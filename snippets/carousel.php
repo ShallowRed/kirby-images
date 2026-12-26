@@ -1,4 +1,4 @@
-<div class="carousel"<?php attr(['data-ratio' => $ratio, 'data-crop' => $crop ? 'true' : 'false', 'data-autoplay' => ($autoplay ?? false) ? 'true' : 'false', 'data-interval' => $interval ?? 5000], null, ' ') ?>>
+<div class="carousel"<?php echo attr(['data-ratio' => $ratio, 'data-crop' => $crop ? 'true' : 'false', 'data-autoplay' => ($autoplay ?? false) ? 'true' : 'false', 'data-interval' => $interval ?? 5000], ' ') ?>>
   <div class="carousel-inner">
     <?php foreach ($images as $index => $image) : ?>
     <div class="carousel-item<?php echo $index === 0 ? ' active' : '' ?>">
